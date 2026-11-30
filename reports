@@ -1,0 +1,5 @@
+1. TOCTOU OTP Bypass for admin logs (https://tinyurl.com/35xax8bu)
+   ->Should check for State Validation like otp on final endpoint 
+   -> RBAC checks on every endpoint for admin permissions
+
+2. 
